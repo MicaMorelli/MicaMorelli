@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hello people 👋
+I'm Micaela, a 25 years-old Game Development Student.
 
-<!--
-**MicaMorelli/MicaMorelli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Game Development student passionate about creating interactive experiences, designing game mechanics, and bringing original ideas to life.
+I'm currently exploring game design 2D and 3D, programming, storytelling, user-intercace and different aspects of game development.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+Developed as part of my academic journey, including collaborative work and playable demos.
+
+**9 a 5**
+- Type: 2D Game
+- Engine: Godot
+- Development: Collaborative project
+- Status: Completed Demo
+- Source Code: Private
+
+**Fungal Mistery**
+- Type: Adventure point and click
+- Engine: Visual Code, Python
+- Development: Collaborative project
+- Status: Demo
+
+---
+
+## Tools & Technologies
+
+- **Game Engines:** Godot
+- **Programming:** GDScript, Python
+- **Version Control:** Git & GitHub
+
+---
+
+## Contact
+Personal email: mica.moreshi@gmail.com
+LinkedIn Profile: https://www.linkedin.com/in/micaela-morelli/

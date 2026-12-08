@@ -1,7 +1,7 @@
 ## Hello people 👋
 I'm Micaela, a 25 years-old Game Development Student. 🇦🇷
 
-I'm passionate about this entyre industry. I'm exploring the creation of interactive experiences, designing game mechanics, and bringing original ideas to life.
+I'm passionate about this entire industry. I'm exploring the creation of interactive experiences, designing game mechanics, and bringing original ideas to life.
 I'm currently studying 2D and 3D game design, programming, storytelling, user-interfaces and different aspects of game development.
 
 ---

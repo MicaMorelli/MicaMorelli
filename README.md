@@ -15,7 +15,7 @@ Developed as part of my academic journey, including collaborative work and playa
 - Development: Collaborative project
 - Status: Completed Demo
 - Source Code: Private
-- Playable link on repository info.
+- Playable link: https://camidcr.itch.io/9-a-5
 
 **Fungal Mistery**
 - Type: Adventure point and click

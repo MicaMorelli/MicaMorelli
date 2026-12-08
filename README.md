@@ -34,5 +34,5 @@ Developed as part of my academic journey, including collaborative work and playa
 ---
 
 ## 👤Contact
-Personal email: mica.moreshi@gmail.com
+Personal email: micamorellisideb@gmail.com
 LinkedIn Profile: https://www.linkedin.com/in/micaela-morelli/

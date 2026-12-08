@@ -6,7 +6,7 @@ I'm currently studying 2D and 3D game design, programming, storytelling, user-in
 
 ---
 
-### 🔎Projects - 
+### 🔎Projects
 Developed as part of my academic journey, including collaborative work and playable demos.
 
 **9 a 5**
@@ -34,5 +34,5 @@ Developed as part of my academic journey, including collaborative work and playa
 ---
 
 ## 👤Contact
-Personal email: micamorellisideb@gmail.com
+E-mail: micamorellisideb@gmail.com
 LinkedIn Profile: https://www.linkedin.com/in/micaela-morelli/

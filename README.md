@@ -10,7 +10,7 @@ I'm currently studying 2D and 3D game design, programming, storytelling, user-in
 Developed as part of my academic journey, including collaborative work and playable demos.
 
 **9 a 5**
-- Type: 2D Game
+- Type: 2D Game - Detective point and click
 - Engine: Godot
 - Development: Collaborative project
 - Status: Completed Demo
@@ -18,7 +18,7 @@ Developed as part of my academic journey, including collaborative work and playa
 - Playable link: https://camidcr.itch.io/9-a-5
 
 **Fungal Mistery**
-- Type: Adventure point and click
+- Type: 2D Game - Adventure point and click
 - Engine: Visual Code, Python
 - Development: Collaborative project
 - Status: Demo

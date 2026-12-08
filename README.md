@@ -1,12 +1,12 @@
 ## Hello people 👋
 I'm Micaela, a 25 years-old Game Development Student.
 
-I'm a Game Development student passionate about creating interactive experiences, designing game mechanics, and bringing original ideas to life.
-I'm currently exploring game design 2D and 3D, programming, storytelling, user-intercace and different aspects of game development.
+I'm passionate about this entyre industry. I'm exploring the creation of interactive experiences, designing game mechanics, and bringing original ideas to life.
+I'm currently studying 2D and 3D game design, programming, storytelling, user-interfaces and different aspects of game development.
 
 ---
 
-### Projects
+### Projects - 
 Developed as part of my academic journey, including collaborative work and playable demos.
 
 **9 a 5**
@@ -15,6 +15,7 @@ Developed as part of my academic journey, including collaborative work and playa
 - Development: Collaborative project
 - Status: Completed Demo
 - Source Code: Private
+- Itchio link on repository info.
 
 **Fungal Mistery**
 - Type: Adventure point and click
@@ -26,7 +27,7 @@ Developed as part of my academic journey, including collaborative work and playa
 
 ## Tools & Technologies
 
-- **Game Engines:** Godot
+- **Game Engines:** Godot, Unity
 - **Programming:** GDScript, Python
 - **Version Control:** Git & GitHub
 
